@@ -1,1 +1,0 @@
-Systemudviklingsmetoden har været **Scrum**, og under dette repositorys _"Projects"_ kan du finde vores _Scrum Board_.
