@@ -1,0 +1,1 @@
+Alle rettigheder forbeholdes projektets collaborators og CDI.
